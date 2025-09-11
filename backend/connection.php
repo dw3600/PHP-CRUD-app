@@ -4,7 +4,7 @@ session_start();
 
 // Change port number to your desire based on your mysql installation
 // Default port for first time MySQL intallation is 3306
-$databaseHost = "mysql:host=localhost:3307;dbname=crud";
+$databaseHost = "mysql:host=localhost:3306;dbname=crud";
 $databaseUser = "root";
 $databasePass = "";
 
